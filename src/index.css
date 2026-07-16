@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+.mySwiper {
+  width: 350px;
+  height: 350px;
+  border-radius: 25px;
+}
+
+.mySwiper .swiper-slide img {
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  border-radius:25px;
+}
+
+
+.swiper-pagination-bullet {
+  background:#fff !important;
+}
+
+
+.swiper-pagination-bullet-active {
+  background:#f97316 !important;
+}
